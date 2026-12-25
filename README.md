@@ -145,6 +145,7 @@ Servers for specific DevOps tools and operations.
 - [j4c0bs/mcp-server-sql-analyzer](https://github.com/j4c0bs/mcp-server-sql-analyzer) - SQL analysis, linting, and dialect conversion using SQLGlot
 - [Jktfe/serveMyAPI](https://github.com/Jktfe/serveMyAPI) - Securely store and access API keys across projects using macOS Keychain
 - [joshuarileydev/app-store-connect-mcp-server](https://github.com/JoshuaRileyDev/app-store-connect-mcp-server) - Communicate with App Store Connect API for iOS Developers
+- [lipw2018/toolresolve-mcp](https://github.com/lipw2018/toolresolve-mcp) - Zero-dependency Node.js stdio MCP server for RFC 7208 SPF 10-DNS-lookup & DMARC audits, Base64URL/JWT inspection, RFC 9562 UUIDv7 generation, Unix timestamp conversion, and LLM token API cost estimation
 
 ## 🧩 Miscellaneous
 
